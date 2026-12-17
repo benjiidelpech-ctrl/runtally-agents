@@ -1,0 +1,2 @@
+{"type":"assistant","message":{"content":[{"type":"tool_use","id":"a","name":"Read","input":{}}]},"sessionId":"one"}
+{"type":"user","message":{"content":[{"type":"tool_result","tool_use_id":"a","is_error":false,"content":"Synthetic response"}]},"sessionId":"two"}

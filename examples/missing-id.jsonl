@@ -1,0 +1,2 @@
+{"type":"response_item","payload":{"type":"function_call","call_id":"a","name":"exec_command"}}
+{"type":"response_item","payload":{"type":"function_call_output"}}

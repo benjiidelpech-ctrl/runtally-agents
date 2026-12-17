@@ -6,6 +6,14 @@ A parent log can contain a successful `spawn_agent` response while the child's l
 
 **[Try the free checker](https://runtally-agents.bdelpech.chatgpt.site/subagents?src=github)** · [Download the synthetic examples](https://github.com/benjiidelpech-ctrl/runtally-agents/archive/refs/heads/main.zip) · [See the eight-session report](https://runtally-agents.bdelpech.chatgpt.site/report?src=github)
 
+## One tool replied. Did the next one?
+
+[Find missing tool results locally](https://runtally-agents.bdelpech.chatgpt.site/missing-tool-results?src=github) in Claude Code and Codex JSONL files. Check the [three-line example](examples/missing-return.jsonl). Read has a result on line 2. Bash has no matching return after line 3. Check the running process and the output before retrying.
+
+[Ten synthetic cases](examples/README.md) · [Offline checker source](missing.cjs) · [Use without counters](https://runtally-agents.bdelpech.chatgpt.site/missing-tool-results?private=1)
+
+With Node.js 20+ in the unzipped repository, run `node missing.cjs --demo`. No dependency install. This free check is separate from the Pro delegation report.
+
 ## Reproduce the missing-child case
 
 These are small, fictional JSONL traces. You can inspect them directly on GitHub without running code or uploading logs.

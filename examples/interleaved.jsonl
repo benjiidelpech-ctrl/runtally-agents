@@ -1,0 +1,5 @@
+{"type":"assistant","message":{"content":[{"type":"tool_use","id":"a","name":"Read","input":{}}]}}
+{"type":"assistant","message":{"content":[{"type":"tool_use","id":"b","name":"Grep","input":{}}]}}
+{"type":"assistant","message":{"content":[{"type":"text","text":"Example progress"}]}}
+{"type":"user","message":{"content":[{"type":"tool_result","tool_use_id":"b","is_error":false,"content":"Synthetic response"}]}}
+{"type":"user","message":{"content":[{"type":"tool_result","tool_use_id":"a","is_error":false,"content":"Synthetic response"}]}}
