@@ -14,6 +14,20 @@ A parent log can contain a successful `spawn_agent` response while the child's l
 
 With Node.js 20+ in the unzipped repository, run `node missing.cjs --demo`. No dependency install. This free check is separate from the Pro delegation report.
 
+## Check a delegation before you retry it
+
+Choose a symptom to inspect a small working example. You can also open a parent JSONL and its matching child files locally.
+
+| Symptom | Check |
+| --- | --- |
+| Claude Code lost an overnight update | [Review launch errors and gaps](https://runtally-agents.bdelpech.chatgpt.site/claude-code-overnight?src=github) |
+| Codex shows several launch cards | [Count failed attempts separately](https://runtally-agents.bdelpech.chatgpt.site/codex-duplicate-spawns?src=github) |
+| Claude Code reports completion without output | [Inspect the child's tool return](https://runtally-agents.bdelpech.chatgpt.site/claude-code-completed-no-output?src=github) |
+| Codex stays at `pending_init` | [Compare a launch ID with the child log](https://runtally-agents.bdelpech.chatgpt.site/codex-pending-init?src=github) |
+| Claude Code cannot find a transcript | [Match an older session to its child](https://runtally-agents.bdelpech.chatgpt.site/claude-code-no-transcript?src=github) |
+
+A tool error still shows activity. Check the original output before deciding if work succeeded. One session is free. Agents Pro scans a folder and saves a local HTML report for US$9 once.
+
 ## Reproduce the missing-child case
 
 These are small, fictional JSONL traces. You can inspect them directly on GitHub without running code or uploading logs.
