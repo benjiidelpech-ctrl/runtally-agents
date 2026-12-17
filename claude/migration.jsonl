@@ -1,0 +1,2 @@
+{"sessionId":"migration","type":"assistant","timestamp":"2026-12-11T04:00:00.000Z","message":{"content":[{"type":"tool_use","id":"dispatch4","name":"Agent","input":{}}]}}
+{"sessionId":"migration","type":"user","timestamp":"2026-12-11T04:00:25.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"dispatch4","is_error":false,"content":"Synthetic result"}]},"toolUseResult":{"agentId":"runner-4"}}

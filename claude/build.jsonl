@@ -1,0 +1,2 @@
+{"sessionId":"build","type":"assistant","timestamp":"2026-12-11T07:00:00.000Z","message":{"content":[{"type":"tool_use","id":"dispatch7","name":"Agent","input":{}}]}}
+{"sessionId":"build","type":"user","timestamp":"2026-12-11T07:00:25.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"dispatch7","is_error":true,"content":"Synthetic failure"}]},"toolUseResult":{"status":"failed"}}

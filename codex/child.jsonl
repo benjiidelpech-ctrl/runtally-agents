@@ -1,0 +1,3 @@
+{"type":"session_meta","timestamp":"2026-12-11T08:00:07.000Z","payload":{"id":"demo-review","source":{"subagent":{"thread_spawn":{"parent_thread_id":"demo-parent"}}}}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:08.000Z","payload":{"type":"function_call","name":"exec_command","call_id":"check","arguments":"{}"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:09.000Z","payload":{"type":"function_call_output","call_id":"check","output":"{\"exit_code\": 1, \"output\": \"Example assertion failed\"}"}}

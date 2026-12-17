@@ -1,0 +1,2 @@
+{"sessionId":"api-review","type":"assistant","timestamp":"2026-12-11T01:00:03.000Z","message":{"content":[{"type":"tool_use","id":"tool1","name":"Bash","input":{}}]},"agentId":"runner-1"}
+{"sessionId":"api-review","type":"user","timestamp":"2026-12-11T01:00:08.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"tool1","is_error":false,"content":"Synthetic result"}]},"agentId":"runner-1"}

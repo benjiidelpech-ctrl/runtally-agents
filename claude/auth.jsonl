@@ -1,0 +1,2 @@
+{"sessionId":"auth","type":"assistant","timestamp":"2026-12-11T06:00:00.000Z","message":{"content":[{"type":"tool_use","id":"dispatch6","name":"Agent","input":{}}]}}
+{"sessionId":"auth","type":"user","timestamp":"2026-12-11T06:00:25.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"dispatch6","is_error":false,"content":"Synthetic result"}]},"toolUseResult":{"agentId":"runner-6"}}

@@ -1,0 +1,2 @@
+{"sessionId":"checkout","type":"assistant","timestamp":"2026-12-11T03:00:05.000Z","message":{"content":[{"type":"tool_use","id":"tool3","name":"Bash","input":{}}]},"agentId":"runner-3"}
+{"sessionId":"checkout","type":"user","timestamp":"2026-12-11T03:00:10.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"tool3","is_error":true,"content":"Synthetic failure"}]},"agentId":"runner-3"}

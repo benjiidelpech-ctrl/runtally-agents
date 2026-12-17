@@ -1,0 +1,7 @@
+{"type":"session_meta","timestamp":"2026-12-11T08:00:00.000Z","payload":{"id":"demo-parent"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:01.000Z","payload":{"type":"function_call","name":"spawn_agent","call_id":"first","arguments":"{}"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:02.000Z","payload":{"type":"function_call_output","call_id":"first","output":"{\"error\": \"Agent path already exists\"}"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:03.000Z","payload":{"type":"function_call","name":"spawn_agent","call_id":"second","arguments":"{}"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:04.000Z","payload":{"type":"function_call_output","call_id":"second","output":"{\"agent_id\": \"demo-missing\"}"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:05.000Z","payload":{"type":"function_call","name":"spawn_agent","call_id":"third","arguments":"{}"}}
+{"type":"response_item","timestamp":"2026-12-11T08:00:06.000Z","payload":{"type":"function_call_output","call_id":"third","output":"{\"agent_id\": \"demo-review\"}"}}

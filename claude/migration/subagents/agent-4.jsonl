@@ -1,0 +1,2 @@
+{"sessionId":"migration","type":"assistant","timestamp":"2026-12-11T04:00:06.000Z","message":{"content":[{"type":"tool_use","id":"tool4","name":"Bash","input":{}}]},"agentId":"runner-4"}
+{"sessionId":"migration","type":"user","timestamp":"2026-12-11T04:00:11.000Z","message":{"content":[{"type":"tool_result","tool_use_id":"tool4","is_error":false,"content":"Synthetic result"}]},"agentId":"runner-4"}
