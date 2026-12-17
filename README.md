@@ -22,6 +22,21 @@ These are small, fictional JSONL traces. You can inspect them directly on GitHub
 
 A tool result establishes activity, including when a tool fails. The checker cannot establish that an agent is still running or that the task succeeded. A missing log alone is insufficient reason to retry.
 
+## Codex queued my message. Did the task start?
+
+A queue receipt can appear after a failed resume. If Codex says the thread already has an active writer, check the original thread for a later reply or tool result before retrying. A queue receipt alone cannot establish that the agent started work.
+
+[Open the two-line example](https://runtally-agents.bdelpech.chatgpt.site/stop-check?src=github-example) · [Read the CLI guide and JSON format](https://runtally-agents.bdelpech.chatgpt.site/stop-check.md)
+
+Stop Check is a free, read-only preview. With Node.js 20 or newer, inspect the [source](https://runtally-agents.bdelpech.chatgpt.site/stop-source.txt), save the [CLI](https://runtally-agents.bdelpech.chatgpt.site/stop-check.cjs) and compare its hash with the [published digest](https://runtally-agents.bdelpech.chatgpt.site/stop-sha256.txt) before running it.
+
+```sh
+node stop-check.cjs --self-test
+node stop-check.cjs --demo resume --json
+```
+
+The example returns `sameThreadResumeFailure: true` for two adjacent lines with the same thread ID. A missing match is inconclusive. The checker cannot see running processes or restart them. It also distinguishes a generic Claude Code HTTP 429 from an explicit weekly limit in supported error records.
+
 ## Check a folder of Claude Code sessions
 
 The [Claude Code folder](claude) includes eight parent logs and six child logs. For a single check in the browser, select [checkout.jsonl](claude/checkout.jsonl) together with its [child](claude/checkout/subagents/agent-3.jsonl). The failed tool still counts as activity.
