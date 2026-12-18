@@ -14,6 +14,8 @@ A parent log can contain a successful `spawn_agent` response while the child's l
 
 With Node.js 20+ in the unzipped repository, run `node missing.cjs --demo`. No dependency install. This free check is separate from the Pro delegation report.
 
+A last line cut off mid-write, as in a log that is still being written, is reported as `truncated: true` and leaves the other results unchanged. `node test/check.cjs` checks the checker against every example below.
+
 ## Check a delegation before you retry it
 
 Choose a symptom to inspect a small working example. You can also open a parent JSONL and its matching child files locally.
