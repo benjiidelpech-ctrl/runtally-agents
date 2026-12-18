@@ -16,3 +16,4 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: node test/check.cjs
+      - run: node test/guard.cjs
