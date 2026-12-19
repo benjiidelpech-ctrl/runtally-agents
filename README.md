@@ -26,7 +26,7 @@ Choose a symptom to inspect a small working example. You can also open a parent 
 | Codex stays at `pending_init` | [Compare a launch ID with the child log](https://runtally-agents.bdelpech.chatgpt.site/codex-pending-init?src=github) |
 | Claude Code cannot find a transcript | [Match an older session to its child](https://runtally-agents.bdelpech.chatgpt.site/claude-code-no-transcript?src=github) |
 
-A tool error still shows activity. Check the original output before deciding if work succeeded. One session is free. Agents Pro scans a folder and saves a local HTML report for US$9 once.
+A tool error still shows activity. Check the original output before deciding if work succeeded. One session is free. [Agents Pro](https://github.com/benjiidelpech-ctrl/runtally-agents-pro) scans a folder and saves a local HTML report. It will cost US$9 once; sales are not open yet.
 
 ## Reproduce the missing-child case
 
@@ -71,7 +71,7 @@ The [Claude Code folder](claude) includes eight parent logs and six child logs. 
 
 **One session is free.** [Install the free VS Code extension](https://runtally-agents.bdelpech.chatgpt.site/subagents?src=github#install) on desktop VS Code 1.90+ and run **RunTally Agents: Check one session** on a parent file. The extension also checks its matching Claude subagents folder.
 
-**[Preview the Pro report](https://runtally-agents.bdelpech.chatgpt.site/report?src=github)** if you review multiple sessions. On these fixtures the eight free checks and one Pro folder scan agree. [Agents Pro](https://runtally-agents.bdelpech.chatgpt.site/subagents?src=github#pro) scans a folder and saves a local HTML report. US$9 once, one user. Includes a desktop VSIX and optional Node.js 22+ CLI.
+**[Preview the Pro report](https://runtally-agents.bdelpech.chatgpt.site/report?src=github)** if you review multiple sessions. On these fixtures the eight free checks and one Pro folder scan agree. [Agents Pro](https://github.com/benjiidelpech-ctrl/runtally-agents-pro) scans a folder and saves a local HTML report. US$9 once, one user. Includes a desktop VSIX and optional Node.js 22+ CLI.
 
 ## Privacy and scope
 
